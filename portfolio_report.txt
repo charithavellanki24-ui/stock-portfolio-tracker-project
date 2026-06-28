@@ -1,0 +1,5 @@
+Stock Portfolio Report
+----------------------
+AAPL Quantity: 7 Value: 1260
+
+Total Investment: $1260
